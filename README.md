@@ -126,3 +126,6 @@
 
 ## 【运维】
 - [老王：互联网运维杂谈微信公众号](https://mp.weixin.qq.com/mp/profile_ext?action=home&__biz=MzA4NjAzMjEyOA==&scene=124#wechat_redirect) -- 善于思考分析总结的运维大佬
+
+## 【内容与工具】
+- [L-Tomato 逻辑实验室](https://www.ltomato.com) -- 自 2020 年持续更新的独立内容实验室，记录技术、AI、电商运营与数字生活
